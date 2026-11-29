@@ -14,7 +14,7 @@ ROOT = os.path.dirname(HERE)
 PY = sys.executable
 
 SECRETS = ["星海精密制造有限公司", "陈志远", "13800000001", "chen.zy@example.com",
-           "星海路88号", "91340200MA2T8K9L3D"]
+           "星海路88号", "91320500MA01ABCD24"]
 KEEP = ["1,234,567.89", "20%"]
 
 
